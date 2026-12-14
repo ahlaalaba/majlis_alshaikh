@@ -127,68 +127,23 @@
           <span>📜</span>
           <span>نشرة أخبار المجلس الرمضانية</span>
         </div>
-        <button class="btn-outline" style="padding: 7px 16px; font-size: 0.85rem;" onclick="toggleEditor()">
-          ✏️ تعديل نص الخبرين
-        </button>
       </div>
 
       <!-- خبران كتابيان فقط -->
       <div class="news-two-grid">
         <article class="news-article anim-up" style="--d: 0.22s;">
           <span class="news-number">الخبر الأول</span>
-          <h3 id="news1Title">افتتاح المجلس الرمضاني السنوي</h3>
-          <p id="news1Body">يسر مجلس عائلة المرحوم الحاج حسن الشيخ دعوتكم لحضور الليالي الرمضانية المباركة يومياً بعد صلاة العشاء، حيث تقام تلاوة القرآن الكريم واللقاء الأخوي لتعزيز أواصر المحبة والتواصل بين أبناء العائلة والأصدقاء.</p>
-          <div class="news-date" id="news1Date">رمضان المبارك • مجلس عائلة الحاج حسن الشيخ</div>
+          <h3>افتتاح المجلس الرمضاني السنوي</h3>
+          <p>يسر مجلس عائلة المرحوم الحاج حسن الشيخ دعوتكم لحضور الليالي الرمضانية المباركة يومياً بعد صلاة العشاء، حيث تقام تلاوة القرآن الكريم واللقاء الأخوي لتعزيز أواصر المحبة والتواصل بين أبناء العائلة والأصدقاء.</p>
+          <div class="news-date">رمضان المبارك • مجلس عائلة الحاج حسن الشيخ</div>
         </article>
 
         <article class="news-article anim-up" style="--d: 0.32s;">
           <span class="news-number">الخبر الثاني</span>
-          <h3 id="news2Title">إحياء ليالي القدر المباركة والختمة القرآنية</h3>
-          <p id="news2Body">يعلن المجلس عن برنامج إحياء ليالي القدر المباركة وختم القرآن الكريم وإهداء ثوابها لروح المرحوم الحاج حسن الشيخ، سائلين الله أن يتغمده بواسع رحمته وأن يبارك للحضور الكريم في أعمالهم وطاعاتهم.</p>
-          <div class="news-date" id="news2Date">رمضان المبارك • اللجنة المنظمة للمجلس</div>
+          <h3>إحياء ليالي القدر المباركة والختمة القرآنية</h3>
+          <p>يعلن المجلس عن برنامج إحياء ليالي القدر المباركة وختم القرآن الكريم وإهداء ثوابها لروح المرحوم الحاج حسن الشيخ، سائلين الله أن يتغمده بواسع رحمته وأن يبارك للحضور الكريم في أعمالهم وطاعاتهم.</p>
+          <div class="news-date">رمضان المبارك • اللجنة المنظمة للمجلس</div>
         </article>
-      </div>
-
-      <!-- لوحة تحرير نص الخبرين (رمز الدخول: 2026) -->
-      <div class="editor-box" id="newsEditor">
-        <h4>تعديل محتوى الخبرين (يُحفظ تلقائياً في المتصفح)</h4>
-        <div class="editor-grid">
-          <div>
-            <div class="field-group">
-              <label for="editTitle1">عنوان الخبر الأول</label>
-              <input type="text" id="editTitle1" />
-            </div>
-            <div class="field-group">
-              <label for="editBody1">نص الخبر الأول</label>
-              <textarea id="editBody1" rows="4"></textarea>
-            </div>
-            <div class="field-group">
-              <label for="editDate1">تذييل / تاريخ الخبر الأول</label>
-              <input type="text" id="editDate1" />
-            </div>
-          </div>
-
-          <div>
-            <div class="field-group">
-              <label for="editTitle2">عنوان الخبر الثاني</label>
-              <input type="text" id="editTitle2" />
-            </div>
-            <div class="field-group">
-              <label for="editBody2">نص الخبر الثاني</label>
-              <textarea id="editBody2" rows="4"></textarea>
-            </div>
-            <div class="field-group">
-              <label for="editDate2">تذييل / تاريخ الخبر الثاني</label>
-              <input type="text" id="editDate2" />
-            </div>
-          </div>
-        </div>
-
-        <div style="display: flex; gap: 10px; flex-wrap: wrap; margin-top: 10px;">
-          <button class="btn-gold" onclick="saveNews()">💾 حفظ التعديلات</button>
-          <button class="btn-outline" onclick="resetNews()">↺ استعادة النص الافتراضي</button>
-          <button class="btn-outline" onclick="closeEditor()">إغلاق</button>
-        </div>
       </div>
     </div>
   </main>
